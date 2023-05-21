@@ -1,6 +1,9 @@
 # Analyseren
 
-Voor het analyseren zijn we begonnen met het opdoen van inspiratie. We hebben 11 verschillende ideeën bedacht waarbij gebruikers realtime interactie met elkaar kunnen hebben. Hieronder staan een aantal van deze ideeën. 
+Voor het analyseren zijn we begonnen met het bekijken van de user stories. Voor deze pagina hebben de de volgende user story gemaakt;
+> Als gebruiker van plantswap wil ik...
+
+ Daarna zijn we begonnen met het opdoen van inspiratie. We hebben 11 verschillende ideeën bedacht waarbij gebruikers realtime interactie met elkaar kunnen hebben. Hieronder staan een aantal van deze ideeën. 
 
 Vervolgens hebben we één van de ideeën uitgewerkt in een morfologische chart. De morph charts worden vaak gebruikt bij product design maar get principe is ook toe te passen op een pagina.
 
