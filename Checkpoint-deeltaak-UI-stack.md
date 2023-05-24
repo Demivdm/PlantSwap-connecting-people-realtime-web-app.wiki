@@ -1,3 +1,5 @@
+# Checkpoint deeltaak UI stack
+
 P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
 
 -Dit gedragscriterium houdt in dat je schetsen maakt om duidelijk over te brengen wat het idee is en wat je hiermee bedoelt. Je kunt de functie van een schets visueel over brengen. Abstract begrip kan een interactie of een stukje javascript zijn. Je maakt dit minder abstract door een beschrijving toe te voegen aan de schetsen.
