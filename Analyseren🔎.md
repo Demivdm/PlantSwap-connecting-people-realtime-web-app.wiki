@@ -1,7 +1,7 @@
 # Analyseren
 
 Voor het analyseren zijn we begonnen met het bekijken van de user stories. Voor deze pagina hebben de de volgende user story gemaakt;
-> Als gebruiker van plantswap wil ik...
+> Als gebruiker van PlantSwap wil ik gebruik kunnen maken van een functie waarbij ik met andere gebruikers interactie kan hebben
 
  Daarna zijn we begonnen met het opdoen van inspiratie. We hebben 11 verschillende ideeën bedacht waarbij gebruikers realtime interactie met elkaar kunnen hebben. Hieronder staan een aantal van deze ideeën. 
 
