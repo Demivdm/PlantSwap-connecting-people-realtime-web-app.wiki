@@ -8,4 +8,4 @@ Welkom bij de PlantSwap-connecting-people-realtime-web-app wiki! Bekijk hier de 
 
 [Integreren📥](https://github.com/Demivdm/PlantSwap-connecting-people-realtime-web-app/wiki/Integreren%F0%9F%93%A5)
 
-[Testen🧩](https://github.com/joelle78/performance-matters-optimized-website/wiki/Testen%F0%9F%A7%A9)
+[Testen🧩](https://github.com/Demivdm/PlantSwap-connecting-people-realtime-web-app/wiki/Testen%F0%9F%A7%A9)
