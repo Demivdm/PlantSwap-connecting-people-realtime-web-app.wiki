@@ -4,7 +4,7 @@ Welkom bij de PlantSwap-connecting-people-realtime-web-app wiki! Bekijk hier de 
 
 [Ontwerpen✏](https://github.com/joelle78/performance-matters-optimized-website/wiki/Ontwerpen%E2%9C%8F)
 
-[Bouwen🛠](https://github.com/joelle78/performance-matters-optimized-website/wiki/Bouwen%F0%9F%9B%A0)
+[Bouwen🛠](https://github.com/Demivdm/PlantSwap-connecting-people-realtime-web-app/wiki/Bouwen%F0%9F%9B%A0)
 
 [Integreren📥](https://github.com/joelle78/performance-matters-optimized-website/wiki/Integreren%F0%9F%93%A5)
 
